@@ -1,2 +1,2 @@
 # marketing-portfolio
-A collection of my creative design, visual communication and digital content projects.
+A collection of my creative work and projects in digital marketing, Canva design, content writing, and social media content creation. This portfolio showcases my creativity, ideas, and practical work as I continue learning, developing my skills, and gaining experience in the digital marketing space. I'm open to feedback, new challenges, and opportunities to grow while contributing value to brands and businesses.
